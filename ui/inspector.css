@@ -1,0 +1,107 @@
+:root {
+  color-scheme: dark;
+  font:
+    13px/1.4 "Segoe UI",
+    sans-serif;
+  color: #deebf1;
+  background: #292929;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 8px 15px 18px;
+}
+form {
+  max-width: 540px;
+}
+label {
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  align-items: center;
+  gap: 10px;
+  margin: 7px 0;
+}
+select,
+input,
+button {
+  font: inherit;
+  color: #eef4f8;
+  background: #202930;
+  border: 1px solid #50606c;
+  border-radius: 5px;
+  height: 29px;
+  padding: 3px 8px;
+}
+input[type="number"] {
+  width: 85px;
+}
+input[type="color"] {
+  width: 85px;
+  padding: 2px;
+}
+details {
+  margin-top: 12px;
+  padding-top: 9px;
+  border-top: 1px solid #444e55;
+}
+summary {
+  font-weight: 600;
+  color: #8ee1f2;
+  cursor: pointer;
+}
+details[open] summary {
+  margin-bottom: 10px;
+}
+fieldset {
+  border: 0;
+  margin: 12px 0 10px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+legend {
+  float: left;
+  min-width: 100px;
+}
+#warnings {
+  display: flex;
+  gap: 12px;
+}
+#warnings label {
+  display: flex;
+  gap: 3px;
+  margin: 0;
+}
+input[type="checkbox"] {
+  margin: 0;
+  height: 16px;
+  accent-color: #62ddf4;
+}
+button {
+  cursor: pointer;
+  background: #b2edf6;
+  color: #11292e;
+  font-weight: 600;
+  border: 0;
+  height: 31px;
+}
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid #99ecff;
+}
+p {
+  color: #b7c9d2;
+  margin: 7px 0;
+}
+.note {
+  font-size: 12px;
+}
+p:empty {
+  display: none;
+}
+[hidden] {
+  display: none !important;
+}

@@ -1,0 +1,42 @@
+# Build output and local installations
+node_modules/
+dist/
+coverage/
+*.sdPlugin/
+*.streamDeckPlugin
+*.streamDeckProfile
+*.sdProfile/
+*.exe
+*.pdb
+*.tsbuildinfo
+
+# Keep device data, exports and diagnostics local
+ProfilesV3/
+logs/
+backups/
+private/
+evidence/
+*.log
+*.jsonl
+*.zip
+*.bak
+*.db
+*.sqlite*
+*.dmp
+*.har
+*.pcap*
+*.streamDeckProfilesBackup
+.env
+.env.*
+.npmrc
+*.pfx
+*.pem
+*.key
+
+# Local tools
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+Desktop.ini

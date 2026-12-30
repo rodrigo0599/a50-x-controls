@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" href="inspector.css" />
+  </head>
+  <body>
+    <form id="form">
+      <label
+        >Key accent<select id="accent">
+          <option value="teal">Ice cyan</option>
+          <option value="blue">Glacier blue</option>
+          <option value="amber">Warm amber</option>
+        </select></label
+      >
+      <label id="stepRow" hidden>Increment<select id="step"></select></label>
+      <label id="modeRow" hidden>Key press<select id="mode"></select></label>
+      <p id="current" hidden></p>
+      <p id="hint"></p>
+      <details id="appearance">
+        <summary>Windows overlay</summary>
+        <label>Position<select id="position"></select></label>
+        <label
+          >Display<select id="display">
+            <option value="primary">Primary display</option>
+            <option value="foreground">Active application</option>
+          </select></label
+        >
+        <label
+          >Size<select id="size">
+            <option value="compact">Compact</option>
+            <option value="standard">Standard</option>
+            <option value="large">Large</option>
+          </select></label
+        >
+        <label>Accent color<input id="color" type="color" /></label>
+        <label
+          >Opacity
+          <span
+            ><input id="opacity" type="number" min="45" max="100" /> %</span
+          ></label
+        >
+        <label
+          >Display time
+          <span
+            ><input
+              id="duration"
+              type="number"
+              min="500"
+              max="8000"
+              step="50"
+            />
+            ms</span
+          ></label
+        >
+        <label
+          >Animation
+          <span
+            ><input id="animation" type="number" min="0" max="350" step="10" />
+            ms</span
+          ></label
+        >
+        <label
+          >Edge margin
+          <span
+            ><input id="margin" type="number" min="0" max="120" /> DIP</span
+          ></label
+        >
+        <fieldset>
+          <legend>Battery alerts</legend>
+          <div id="warnings"></div>
+        </fieldset>
+        <button type="button" id="preview">Preview overlay</button>
+        <p class="note">
+          Preview uses simulated values. Overlay preferences apply to every key.
+        </p>
+      </details>
+    </form>
+    <script src="inspector.js"></script>
+  </body>
+</html>

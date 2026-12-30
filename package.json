@@ -1,0 +1,26 @@
+{
+  "name": "a50-x-deck",
+  "private": true,
+  "version": "1.2.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && node scripts/build.mjs",
+    "test": "node --experimental-strip-types --test test/*.test.ts",
+    "validate": "streamdeck validate dev.local.a50x.sdPlugin",
+    "pack": "streamdeck pack dev.local.a50x.sdPlugin --output dist --force"
+  },
+  "dependencies": {
+    "@elgato/streamdeck": "3.0.7",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@elgato/cli": "1.10.6",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "^24",
+    "@types/ws": "^8",
+    "esbuild": "0.28.2",
+    "fflate": "^0.8.2",
+    "prettier": "^3.10.2",
+    "typescript": "~5.9.0"
+  }
+}
