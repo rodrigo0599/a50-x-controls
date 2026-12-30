@@ -2,7 +2,7 @@
 
 Control the **ASTRO A50 X** from an Elgato Stream Deck and see what changes when you turn the headset wheel. The keys and Windows overlay follow the headset’s own volume and Game/Voice mix, even with Logitech G HUB minimized.
 
-[Install](#install) · [Key layout](#key-layout) · [Overlay settings](docs/guide.md#customize-the-overlay) · [Troubleshooting](docs/guide.md#troubleshooting) · [Build from source](docs/development.md)
+**[Download v1.2 for Windows](https://github.com/rodrigo0599/a50-x-controls/releases/download/v1.2.0/A50-X-Controls-1.2.streamDeckPlugin)** · [Install](#install) · [Key layout](#key-layout) · [Overlay settings](docs/guide.md#customize-the-overlay) · [Troubleshooting](docs/guide.md#troubleshooting) · [Build from source](docs/development.md)
 
 ![The 14-key A50 X profile beside two Windows overlays showing a volume adjustment and a two-step shift toward Game](docs/images/overview.png)
 
@@ -12,7 +12,7 @@ Control the **ASTRO A50 X** from an Elgato Stream Deck and see what changes when
 
 You’ll need Windows, the A50 X base station connected to your PC, Logitech G HUB running in the background, and the Stream Deck desktop app. The plugin targets Stream Deck software 7.1 or later. Hardware testing used Windows 11 and a 15-key Stream Deck (2019).
 
-1. In this repository’s **Releases** section, download **A50-X-Controls-1.2.streamDeckPlugin** from the v1.2 release.
+1. Download **A50-X-Controls-1.2.streamDeckPlugin** using the link above. The [v1.2 release](https://github.com/rodrigo0599/a50-x-controls/releases/tag/v1.2.0) also includes the optional profile and SHA-256 checksums.
 2. Open the file and choose **Install** in Stream Deck. The Windows overlay is included.
 3. In the action list, expand **A50 X Controls**. Drag **Device volume**, **Game/Voice balance** and **Connection and sync** onto three keys. To use the full layout instead, import the optional **A50-X-Controls.streamDeckProfile** from the same release and select it in the profile menu.
 4. Wait for **LIVE**, minimize G HUB and turn the wheel one step. The percentage on the key should change and the overlay should briefly appear.
@@ -54,4 +54,8 @@ A50 X Controls is free. Sponsorships help fund hardware testing and future updat
 
 <a href="https://github.com/sponsors/rodrigo0599"><img src="docs/images/sponsor.png" alt="Sponsor on GitHub" width="214" height="42"></a>
 
-A50 X Controls is an independent community project. Logitech, ASTRO and Elgato do not sponsor or endorse it.
+## License
+
+A50 X Controls is available under the [MIT License](LICENSE). Third-party dependencies retain their own licenses.
+
+This is an independent community project. Logitech, ASTRO and Elgato do not sponsor or endorse it.
