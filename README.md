@@ -4,6 +4,8 @@ Control the **ASTRO A50 X** from an Elgato Stream Deck and see what changes when
 
 **[Download v1.2 for Windows](https://github.com/rodrigo0599/a50-x-controls/releases/download/v1.2.0/A50-X-Controls-1.2.streamDeckPlugin)** · [Install](#install) · [Key layout](#key-layout) · [Overlay settings](docs/guide.md#customize-the-overlay) · [Troubleshooting](docs/guide.md#troubleshooting) · [Build from source](docs/development.md)
 
+> **Gaming with the overlay?** In the game’s video settings, set **Display Mode** to **Borderless Fullscreen** (also called **Borderless Windowed**). Fullscreen mode can hide the volume and Game/Voice popup.
+
 ![The 14-key A50 X profile beside two Windows overlays showing a volume adjustment and a two-step shift toward Game](docs/images/overview.png)
 
 *The optional 15-key layout and two overlay states, shown with sample values. One key stays free.*
@@ -42,7 +44,7 @@ Select an A50 X key, expand **Windows overlay** and choose **Preview overlay** t
 
 ## Compatibility and privacy
 
-The plugin reads device values through G HUB’s local agent. It never falls back to Windows output volume. The agent must keep running, and changes to its undocumented interface may affect compatibility. The overlay works on the Windows desktop and can appear over borderless games. Exclusive fullscreen can hide it.
+The plugin reads device values through G HUB’s local agent. It never falls back to Windows output volume. The agent must keep running, and changes to its undocumented interface may affect compatibility.
 
 The plugin connects locally to Stream Deck and G HUB. It has no cloud account or analytics service. If you report an issue, please omit personal profiles, unredacted logs and device identifiers.
 

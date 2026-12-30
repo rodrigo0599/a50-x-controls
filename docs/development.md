@@ -37,6 +37,7 @@ The v1.2 checks used an ASTRO A50 X on firmware 1.2.18, G HUB 2026.8, Windows 11
 | Installed plugin | After a Stream Deck restart, the installed plugin sent updated key images and showed the popup when the device settings changed through G HUB. |
 | Windows overlay | Six positions and three sizes passed on both 4K displays at 150%. Tests also covered simulated work areas at five scaling levels. |
 | Rapid changes | Two simulated bursts of 50 updates each produced one popup per burst. Both hid about 1.8 seconds after the final update. |
-| Focus and input | A borderless test window kept keyboard focus and remained the pointer target. Commercial games and exclusive fullscreen were outside this check. |
+| Focus and input | A borderless test window kept keyboard focus and remained the pointer target. |
+| In-game display mode | A player reported that the overlay was hidden in **Fullscreen** and appeared after switching the same game to **Borderless**. Results can vary by game. |
 
 Physical headset controls and Deck button presses were tested in v1.1. The v1.2 checks used SDK events and independent device reads. They did not repeat manual button presses, headset power cycling, EQ or sidetone writes, or an agent restart. Low-battery warnings used simulated values. **LIVE** describes current G HUB readings for the base and headset. The base can remain active when the headset radio is off.

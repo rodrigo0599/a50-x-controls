@@ -57,7 +57,7 @@ Use **Display only** to keep the key read-only. **Apply factory default** select
 | **STALE** or **UNAVAILABLE** | The plugin lacks a fresh sample. Wait for **LIVE**. If that fails, reopen G HUB and confirm that it shows the headset. |
 | Windows volume and the key differ | They are separate settings. Turn the physical A50 X wheel to check the headset reading. |
 | The keys update without a popup | Enable **Overlay**, check the selected display and try **Preview overlay**. A fresh volume and balance reading must both be available. Reconnecting alone does not trigger a popup. |
-| The overlay disappears in a game | Try borderless windowed mode. Exclusive or protected fullscreen can prevent Windows from drawing desktop overlays. |
+| The overlay disappears in a game | In the game’s video settings, set **Display Mode** to **Borderless Fullscreen** (also called **Borderless Windowed**). Apply the change and turn the headset wheel one step to check the popup. |
 | **Launch G HUB** fails | The action expects the standard Windows Program Files installation of G HUB. Start it manually if it lives elsewhere. |
 
 For a useful issue report, include the app versions, the action name, what you expected and what happened. Use the simulated preview for screenshots. Leave out account names, serial numbers, personal presets, complete logs and exported profiles.
